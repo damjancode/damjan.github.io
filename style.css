@@ -1,0 +1,77 @@
+/* Reset default styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body styling with gradient */
+body {
+    font-family: 'Arial', sans-serif;
+    height: 100vh;
+    background: linear-gradient(135deg, #6a11cb, #2575fc);
+    color: white;
+}
+
+/* Menu styling */
+.menu {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    background-color: rgba(0, 0, 0, 0.5); /* semi-transparent */
+}
+
+.menu h1 {
+    font-size: 24px;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.menu a:hover {
+    color: #ffeb3b;
+}
+
+/* Centered welcome section */
+.naslov {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: calc(100vh - 80px); /* subtract menu height */
+    text-align: center;
+    padding: 0 20px;
+}
+
+.naslov h1 {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+.naslov h3 {
+    font-size: 20px;
+    margin-bottom: 40px;
+}
+
+/* Button styling */
+.naslov button {
+    padding: 15px 40px;
+    font-size: 18px;
+    border: none;
+    border-radius: 30px;
+    background-color: #ffeb3b;
+    color: #000;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.naslov button:hover {
+    background-color: #fdd835;
+    transform: scale(1.05);
+}
